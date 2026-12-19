@@ -1,4 +1,4 @@
-# trtt-seo-technical-audit-engine
+# TRTT SEO Technical Audit Engine
 
 **TRTT Voyage · Original Project Workspace**
 
